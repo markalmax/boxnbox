@@ -470,10 +470,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Actors.ActorMovement
   ShowTopMostFoldoutHeaderGroup: 1
-  speed: 2700
-  maxSpeed: 14
-  jumpForce: 850
-  maxJumps: 3
+  speed: 1000
+  maxSpeed: 15
+  jumpForce: 500
+  maxJumps: 2
   ground:
     serializedVersion: 2
     m_Bits: 8

@@ -74,6 +74,7 @@ namespace Actors
         {
             if (no != null)
             {
+                isDead = true;
                 no.Despawn(true);
             }
         }
@@ -99,6 +100,7 @@ namespace Actors
         private void ReviveOnServer()
         {
             health.Value = maxHealth;
+            isDead = false;
             transform.position = Vector2.zero;
             if (no != null)
             {
